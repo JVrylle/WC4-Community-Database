@@ -1,0 +1,31 @@
+# ===== WC4 Community Database =====
+
+# --- AI instructions, plans, and local tooling (never commit) ---
+AGENTS.md
+TODO_LOCAL.md
+CLAUDE.md
+GEMINI.md
+.agents/
+.claude/
+.cursor/
+.playwright-cli/
+skills-lock.json
+
+# --- Source package + extraction intermediates ---
+*.xapk
+WC4_Extracted/
+WC4_Organized/
+
+# --- OS junk ---
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- Editors / temp ---
+.vscode/
+*.swp
+*.tmp
+*.log
+
+# --- Local launcher scripts ---
+open-site.bat
